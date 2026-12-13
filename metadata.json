@@ -1,0 +1,6 @@
+{
+  "name": "FakturStudio",
+  "description": "Aplikasi pembuat invoice, faktur alat berat, dan kwitansi bermeterai dengan berbagai model template siap cetak.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
